@@ -1,0 +1,4 @@
+dependencies {
+    testImplementation libs.okhttp5
+    testImplementation libs.okhttp5.tls
+}

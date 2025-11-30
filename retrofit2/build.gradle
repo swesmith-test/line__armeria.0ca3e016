@@ -1,0 +1,7 @@
+dependencies {
+    api libs.retrofit2
+
+    implementation libs.caffeine
+
+    testImplementation libs.retrofit2.converter.jackson
+}

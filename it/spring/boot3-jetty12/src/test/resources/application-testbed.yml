@@ -1,0 +1,9 @@
+# This currently doesn't work. See https://github.com/line/armeria/issues/5039
+server.port: -1
+---
+armeria:
+  ports:
+    - port: 0
+      protocols: HTTP
+  # Set graceful shutdown timeout to 0 to stop the server immediately.
+  graceful-shutdown-quiet-period-millis: 0
